@@ -1,2 +1,2 @@
 Welcome to the CBasic_baitapnhomlaptrinh wiki!
-hi
+![ảnh](https://www.w3schools.com/w3css/img_lights.jpg)
